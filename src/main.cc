@@ -36,7 +36,7 @@ int main() {
 
     // Status 1 means the file couldn't be openned at all.  So don't
     // bother doing anything in that case, or if the list is empty.
-    if (status != 1 || list.size()==0) { 
+    if (status != 1 && list.size()==0) { 
         // Sort then print the list
         SortShapes(list);
         for (auto shapeptr: list) shapeptr->Print();

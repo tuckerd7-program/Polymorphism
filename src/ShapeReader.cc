@@ -12,7 +12,7 @@ int ReadShapeFile(string filename, vector<Shape*> &shapelist) {
 
     // Otherwise, let's read that file!
     else {
-        int linecount = 0;
+        int linecount = 1;
         cout << "Reading " << filename << " " << endl;
         while (!shapefile.eof()) {
 
@@ -32,7 +32,9 @@ int ReadShapeFile(string filename, vector<Shape*> &shapelist) {
             if (shapefile.fail()) {
                 cerr << "  WARNING on line " << linecount << ":  Could not read the line." << endl;
                 status = 2;
-            }
+                shapefile.clear();
+                shapefile.ignore();
+		}
 
             // If there were no parameters, then there's no valid shape read ...
             else if (params.size() == 0) {
