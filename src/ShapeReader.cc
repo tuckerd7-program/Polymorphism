@@ -48,7 +48,9 @@ int ReadShapeFile(string filename, vector<Shape*> &shapelist) {
             }
 
             // TO-DO:  Square?
-
+           else if (shapename == "Square") {
+              shapelist.push_back(new Square(params[0]));
+	   }
             // If we don't have a rule above for creating that shape, then warn us
             else {
                 cerr << "  WARNING on line " << linecount << ":  Can't yet read a shape called '" << shapename << "'." << endl;
