@@ -1,0 +1,6 @@
+Circle 2.1
+Circle 3.2
+Square 5.1
+Rectangle 9.1 2.4
+Circle 0.7
+Square 2.1
