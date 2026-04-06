@@ -1,8 +1,9 @@
 #include<Shape.h>
+#include<Square.h>
 
 // TO-DO:  Implement constructor and methods
 
-Square::Square(double inSidesL) : Shape("Square"), sidesL_(inRadius) {}
+Square::Square(double inSidesL) : Shape("Square"), sidesL_(inSidesL) {}
 
 //return the Square's length in sides
 double Square::GetSidesL() const {
@@ -10,7 +11,7 @@ double Square::GetSidesL() const {
 }
 
 //return the squares area which is s * s
-double Circe::CalculateArea() const {
+double Square::CalculateArea() const {
 	return GetSidesL() * GetSidesL();
 }
 
